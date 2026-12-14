@@ -1281,6 +1281,33 @@ export const weapons = {
           EXTENDED_MAGAZINE: {}
         }
       }
+    },
+    SHEAR: {
+      archetype: 'ENERGY',
+      displayName: 'LAS-22 Shear',
+      attachments: {
+        OPTICS: {
+          TUBE_RED_DOT_X2: { default: true },
+          REFLEX_SIGHT: {},
+          TUBE_RED_DOT_X1_5: {},
+          REFLEX_SIGHT_MK_2: {},
+          HOLOGRAPHIC_SIGHT: {},
+          COMBAT_SCOPE_X4: {}
+        },
+        UNDERBARREL: {
+          LASER_SIGHT: { default: true },
+          NO_UNDERBARREL: {},
+          LASER_SIGHT_WITH_FLASHLIGHT: {},
+          ANGLED_FOREGRIP: {},
+          LASER_SIGHT_ANGLED_FOREGRIP: {}
+        },
+        MUZZLE: {},
+        MAGAZINE: {
+          STANDARD_HEATSINK: { default: true },
+          HIGH_CAPACITY_HEATSINK: {},
+          RAPID_HEATSINK: {}
+        }
+      }
     }
   },
   secondary: {
@@ -1514,6 +1541,10 @@ export const grenades = {
   CALTROPS: {
     archetype: 'SPECIAL',
     displayName: 'G-11 Caltrops'
+  },
+  HIVE: {
+    archetype: 'SPECIAL',
+    displayName: 'BE-3 Hive'
   }
 } as const satisfies Readonly<Record<string, IGrenade>>;
 

@@ -96,6 +96,9 @@ export const perks = {
   },
   STATIONARY_SHROUD: {
     displayName: 'Stationary Shroud'
+  },
+  KINETIC_DISPLACEMENT_MITIGATION: {
+    displayName: 'Kinetic Displacement Mitigation'
   }
 } as const satisfies Readonly<Record<string, IPerk>>;
 

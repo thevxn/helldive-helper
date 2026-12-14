@@ -121,6 +121,9 @@ export const attachments = {
     },
     HIGH_DISSIPATION_HEATSINK: {
       displayName: 'High Dissipation Heatsink'
+    },
+    RAPID_HEATSINK: {
+      displayName: 'Rapid Heatsink'
     }
   }
 } as const satisfies Record<AttachmentCategory, Record<string, IAttachment>>;

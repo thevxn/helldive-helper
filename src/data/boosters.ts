@@ -60,6 +60,15 @@ export const boosters = {
   },
   SURPLUS_EAT_ALLOCATION: {
     displayName: 'Surplus EAT Allocation'
+  },
+  FRV_SUPPORT_GUNNER: {
+    displayName: 'FRV Support: Gunner'
+  },
+  FRV_SUPPORT_INCINERATOR: {
+    displayName: 'FRV Support: Incinerator'
+  },
+  FRV_SUPPORT_SUPPLY: {
+    displayName: 'FRV Support: Supply'
   }
 } as const satisfies Readonly<Record<string, IBooster>>;
 
