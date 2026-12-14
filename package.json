@@ -9,7 +9,7 @@
     "build-only": "vite build",
     "preview": "vite preview",
     "type-check": "vue-tsc --noEmit -p tsconfig.app.json --composite false",
-    "lint": "eslint ./src --cache --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix --ignore-path .gitignore && stylelint src/assets/styles/main.css --cache --fix",
+    "lint": "eslint ./src --cache --fix && stylelint src/assets/styles/main.css --cache --fix",
     "postversion": "git push --follow-tags"
   },
   "dependencies": {
@@ -46,7 +46,7 @@
     "vue-tsc": "^3.4.1"
   },
   "lint-staged": {
-    "*.{vue,js,jsx,cjs,mjs,ts,tsx,cts,mts}": "eslint --cache ./src --fix --ignore-path .eslintignore",
+    "*.{vue,js,jsx,cjs,mjs,ts,tsx,cts,mts}": "eslint --cache ./src --fix",
     "*.{js, md}": "prettier --write",
     "main.css": "stylelint --cache --fix"
   }

@@ -59,7 +59,7 @@
   interface IProps {
     primaryWeaponCode: PrimaryWeaponKey | null;
     attachmentCategory: AttachmentCategory | null;
-    selectedAttachment: AttachmentKey | null;
+    selectedAttachment?: AttachmentKey | null;
     playerIndex: number | null;
     position: number | null;
     display: boolean;

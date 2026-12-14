@@ -1,5 +1,5 @@
 {
-  "extends": "@vue/tsconfig/tsconfig.web.json",
+  "extends": "@vue/tsconfig/tsconfig.dom.json",
   "include": ["env.d.ts", "src/**/*", "src/**/*.vue", "global.d.ts"],
   "exclude": ["src/**/__tests__/*"],
   "compilerOptions": {
@@ -9,7 +9,6 @@
       "@/*": ["./src/*"]
     },
     "lib": ["es2017", "dom"],
-    "sourceMap": true,
-    "ignoreDeprecations": "5.0"
+    "sourceMap": true
   }
 }
