@@ -1308,6 +1308,11 @@ export const weapons = {
           RAPID_HEATSINK: {}
         }
       }
+    },
+    LASGUN: {
+      archetype: 'ENERGY',
+      displayName: 'CE-96 Lasgun',
+      attachments: {}
     }
   },
   secondary: {
@@ -1415,6 +1420,10 @@ export const weapons = {
     MIST: {
       archetype: 'AMMO',
       displayName: 'P-44 Mist'
+    },
+    CRYSKNIFE: {
+      archetype: 'MELEE',
+      displayName: 'CQC-63 Crysknife'
     }
   }
 } as const satisfies Readonly<IWeaponMap>;

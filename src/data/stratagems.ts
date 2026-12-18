@@ -388,6 +388,14 @@ export const stratagems = {
   NOVA: {
     displayName: 'LAS-44 Nova',
     category: 'WEAPON'
+  },
+  STONE_BURNER: {
+    displayName: 'BOM-30 Stone Burner',
+    category: 'WEAPON'
+  },
+  SHIELD_PIERCER: {
+    displayName: 'DI-2 Shield Piercer',
+    category: 'WEAPON'
   }
 } as const satisfies Readonly<Record<string, IStratagem>>;
 

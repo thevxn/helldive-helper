@@ -99,6 +99,9 @@ export const perks = {
   },
   KINETIC_DISPLACEMENT_MITIGATION: {
     displayName: 'Kinetic Displacement Mitigation'
+  },
+  PERSONAL_SHIELD: {
+    displayName: 'Personal Shield'
   }
 } as const satisfies Readonly<Record<string, IPerk>>;
 
