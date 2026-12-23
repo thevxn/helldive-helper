@@ -1,4 +1,12 @@
-export const stratagemCategories = ['ORBITAL', 'EAGLE', 'WEAPON', 'BACKPACK', 'STATIONARY', 'VEHICLE'] as const;
+export const stratagemCategories = [
+  'ORBITAL',
+  'EAGLE',
+  'BUZZARD',
+  'WEAPON',
+  'BACKPACK',
+  'STATIONARY',
+  'VEHICLE'
+] as const;
 export type StratagemCategory = keyof typeof stratagemCategories;
 
 export interface IStratagem {
@@ -396,6 +404,14 @@ export const stratagems = {
   SHIELD_PIERCER: {
     displayName: 'DI-2 Shield Piercer',
     category: 'WEAPON'
+  },
+  BUZZARD_NAPALM_BARRAGE: {
+    displayName: 'Buzzard Napalm Barrage',
+    category: 'BUZZARD'
+  },
+  BUZZARD_MINI_NUKE_STRIKE: {
+    displayName: 'Buzzard Mini-Nuke Strike',
+    category: 'BUZZARD'
   }
 } as const satisfies Readonly<Record<string, IStratagem>>;
 
