@@ -101,3 +101,9 @@ Note: As per [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refer
        npm install
 3.
        npm run dev
+
+## Run Tests
+
+```sh
+npm test
+```
